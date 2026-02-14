@@ -1,0 +1,20 @@
+body { margin: 0; overflow: hidden; font-family: 'Segoe UI', sans-serif; background: #000; touch-action: none; }
+
+#ui { position: absolute; bottom: 30px; width: 100%; display: flex; justify-content: space-between; padding: 0 50px; box-sizing: border-box; pointer-events: none; z-index: 100; }
+.hud-box { background: rgba(0,0,0,0.8); padding: 20px; border-radius: 15px; border-left: 5px solid #00f2ff; min-width: 180px; box-shadow: 0 0 20px rgba(0,242,255,0.2); }
+.speed-box { border-left-color: #ff3300; text-align: right; }
+.stat-label { font-size: 14px; color: #aaa; text-transform: uppercase; }
+.stat-val { font-size: 28px; font-weight: bold; color: #ffcc00; display: block; }
+
+#start-screen {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle, #222, #000);
+    display: flex; flex-direction: column; justify-content: center; align-items: center; z-index: 1000; color: white;
+}
+button { padding: 18px 60px; font-size: 28px; cursor: pointer; background: #2ecc71; border: none; border-radius: 50px; color: white; font-weight: bold; transition: 0.3s; box-shadow: 0 0 20px rgba(46,204,113,0.5); }
+
+#mobile-controls { position: absolute; bottom: 130px; width: 100%; display: none; justify-content: space-between; padding: 0 40px; box-sizing: border-box; z-index: 1000; pointer-events: none; }
+@media (max-width: 1024px) { #mobile-controls { display: flex; } }
+.control-group { display: flex; gap: 20px; }
+.btn { width: 85px; height: 85px; background: rgba(255,255,255,0.1); border: 2px solid rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 30px; pointer-events: auto; user-select: none; }
+#btn-gas { background: rgba(46, 204, 113, 0.3); width: 100px; height: 100px; border-color: #2ecc71; }
